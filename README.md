@@ -15,7 +15,7 @@ Navigate a scrolling arena, avoid enemy fire, and destroy all enemy turrets to w
 | A | Fire; select a menu item |
 | Menu | Return from gameplay to the menu |
 
-The completed gameplay is single-player. The academic repository also contains networking experiments and multiplayer state scaffolding, but multiplayer is disabled in the final menu and was not completed.
+The completed gameplay is single-player. The academic repository also contains networking experiments and multiplayer state scaffolding. Multiplayer is disabled in the final menu and was not completed because, as explained in the video, the ESP32 doesn't have enough RAM to run both the framebuffer and multiplayer-over-wifi communication.
 
 ## My contributions
 
